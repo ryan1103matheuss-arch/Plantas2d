@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ryan Matheus | Plantas baixas e desenhos técnicos</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1115;--card:#151920;--line:#ffffff1f;--tx:#e9e7e1;--mu:#a5a8ae;--au:#d4af37;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Space Grotesk",system-ui,sans-serif;color:var(--tx);line-height:1.6;background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px) 0 0/40px 40px;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:32px 32px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--au);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:#0f1115ee;border-bottom:1px solid var(--line)}
+.w{width:min(1120px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 0}
+nav b{letter-spacing:.18em;color:var(--au)}
+nav div{display:flex;gap:20px;font-size:.9rem}
+nav a:hover{color:var(--au)}
+section{padding:80px 0}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;padding:56px 0}
+h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.08;margin-bottom:20px}
+h2{font-size:1.9rem;margin-bottom:28px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+p{color:var(--mu)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:13px 22px;border:1px solid var(--au);color:var(--au);font-weight:500}
+.btn.f{background:var(--au);color:var(--bg)}
+.btn:hover{filter:brightness(1.2)}
+.frame{position:relative;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:6px;background:#12151bdd;padding:14px}
+.tit{display:flex;justify-content:space-between;gap:10px;font-size:.85rem;color:var(--au)}
+.tit span+span{color:var(--mu)}
+#casa{display:block;width:100%;cursor:grab;touch-action:pan-y;user-select:none}
+.piso{fill:#1b212b;stroke:#fff9;stroke-width:1;cursor:pointer}
+.piso:hover,.piso.on{fill:#d4af3755;stroke:var(--au);stroke-width:2.5;filter:drop-shadow(0 0 6px #d4af37)}
+.gr{stroke:#ffffff18;pointer-events:none}
+.par{fill:#cfd6e022;stroke:#e9e7e1aa;pointer-events:none}
+.mov{fill:#d4af3718;stroke:var(--au);stroke-width:.8;pointer-events:none}
+.rot{fill:var(--tx);font-size:13px;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#0f1115;stroke-width:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:.8rem;background:none;color:var(--tx);border:1px solid var(--line);padding:6px 10px;cursor:pointer}
+.chips button.on{border-color:var(--au);color:var(--au)}
+#info{position:absolute;right:14px;top:44px;width:min(240px,80%);background:var(--card);border:1px solid var(--au);padding:14px;font-size:.85rem}
+#info strong{display:block;font-size:1rem}
+#info em{color:var(--au);font-style:normal;font-size:1.3rem}
+#info button{position:absolute;right:8px;top:4px;background:none;border:0;color:var(--mu);font-size:1.3rem;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);padding:24px;font:inherit;color:inherit;text-align:left;transition:.25s}
+.card:hover,.card:focus-within{border-color:var(--au);transform:translateY(-4px)}
+.card h3{margin-bottom:8px}
+summary{cursor:pointer;color:var(--au);margin-top:14px}
+details p{margin-top:8px}
+button.card{cursor:pointer}
+.card svg{width:100%;background:#0f1115;border:1px solid var(--line);margin-bottom:14px}
+.d{fill:none;stroke:var(--tx);stroke-width:2}
+.g{fill:none;stroke:var(--au);stroke-width:1}
+dialog{margin:auto;width:min(600px,92%);max-height:90vh;background:var(--card);color:var(--tx);border:1px solid var(--au);padding:24px}
+dialog::backdrop{background:#000c}
+dialog svg{width:100%;margin:14px 0}
+dialog ul{margin:12px 0 0 18px}
+.contato a{font-size:1.05rem}
+.dados{margin-top:28px;user-select:text;overflow-wrap:anywhere}
+.dados p{color:var(--tx)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mu);font-size:.85rem}
+@media(max-width:820px){.hero,.grid{grid-template-columns:1fr}section{padding:56px 0}#info{position:relative;top:0;right:0;width:100%;margin-top:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<header><nav class="w"><a href="#inicio"><b>RYAN MATHEUS</b></a><div><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos 2D</a><a href="#contato">Contato</a></div></nav></header>
+
+<main class="w">
+<section class="hero" id="inicio">
+ <div>
+  <h1>Ryan Matheus Santana Nogueira</h1>
+  <p>Transformo ideias em plantas baixas, desenhos técnicos em 2D e artes arquitetônicas claras e bem apresentadas.</p>
+  <div class="btns"><a class="btn f" href="#projetos">Explorar projetos</a><a class="btn" href="#contato">Entrar em contato</a></div>
+ </div>
+ <div class="frame">
+  <div class="tit"><span>ESTUDO VOLUMÉTRICO / 3D</span><span>Arraste para girar</span></div>
+  <svg id="casa" viewBox="-300 -230 600 460" role="img" aria-label="Planta 3D de uma casa com quatro ambientes"></svg>
+  <div class="chips" id="chips"></div>
+  <div id="info" hidden aria-live="polite"><button aria-label="Fechar">×</button><strong></strong><em></em><p></p></div>
+ </div>
+</section>
+
+<section id="servicos">
+ <h2>Serviços e soluções</h2>
+ <div class="grid">
+  <div class="card"><h3>Plantas baixas 2D</h3><p>Distribuição dos ambientes com medidas e leitura fácil.</p><details><summary>Ver o que inclui</summary><p>Layout de mobiliário, cotas, áreas e versão humanizada.</p></details></div>
+  <div class="card"><h3>Desenhos técnicos</h3><p>Representação precisa para orientar o projeto.</p><details><summary>Ver o que inclui</summary><p>Cortes, fachadas, cotas, legendas e organização em prancha.</p></details></div>
+  <div class="card"><h3>Artes e layouts digitais</h3><p>Apresentações visuais que ajudam a imaginar o espaço.</p><details><summary>Ver o que inclui</summary><p>Plantas coloridas, pranchas de apresentação e composições para divulgação.</p></details></div>
+ </div>
+</section>
+
+<section id="projetos">
+ <h2>Projetos 2D</h2>
+ <p style="margin:-14px 0 24px">Estudos conceituais ilustrativos. Toque em um para ver os detalhes.</p>
+ <div class="grid" id="galeria"></div>
+</section>
+
+<section id="contato" class="contato">
+ <h2>Vamos desenhar seu projeto?</h2>
+ <p>Conte o que você precisa: ambiente, medidas e prazo.</p>
+ <div class="btns"><a class="btn f" href="mailto:ryan1103matheuss@gmail.com">Enviar e-mail</a><a class="btn" href="https://wa.me/5511978880050" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <div class="dados"><p>E-mail: ryan1103matheuss@gmail.com</p><p>WhatsApp: (11) 97888-0050</p></div>
+</section>
+</main>
+<footer><div class="w">Ryan Matheus Santana Nogueira, 2026</div></footer>
+<dialog id="modal"><h3></h3><div></div><form method="dialog"><button class="btn">Fechar</button></form></dialog>
+
+<script>
+const $=s=>document.querySelector(s);
+const NS="http://www.w3.org/2000/svg";
+const svg=$("#casa");
+function el(tag,attrs,pai){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);pai.appendChild(e);return e}
+
+// x, y, largura, profundidade em metros
+const comodos=[
+ {n:"Sala de Estar",r:[0,0,6,5],d:"Planta baixa humanizada com layout de mobiliário e circulação livre."},
+ {n:"Cozinha & Jantar",r:[6,0,6,4],d:"Ambientes integrados, com bancada e mesa para quatro lugares."},
+ {n:"Suíte Principal",r:[0,5,6,4],d:"Dormitório com cama de casal, armário e área de banho."},
+ {n:"Área Externa",r:[6,4,6,5],d:"Deck e piscina conectados à área social."}
+];
+// paredes: x1,y1,x2,y2,altura (os vãos são as portas)
+const paredes=[[0,0,12,0],[0,0,0,9],[0,9,6,9],[12,0,12,4],[6,0,6,1.2],[6,2.8,6,4],[0,5,3.5,5],[4.8,5,6,5],[6,5,6,9],[6,4,8,4],[10,4,12,4],[12,4,12,9,.4],[6,9,12,9,.4]];
+// móveis: x,y,largura,profundidade,altura
+const moveis=[[.4,.5,1,3,.6],[2.2,1.5,1.2,1.6,.35],[5.4,1.3,.3,2.4,.5],[7,.2,4.8,.8,.9],[8,2,2,1.2,.75],[.3,6,2.4,2.2,.5],[5,6,.7,2.8,1.6],[7,5.5,3,2.4,.1],[10.6,5.5,.8,2,.35]];
+
+let ang=-0.6,incl=.58,sel=null;
+const P=(x,y,z=0)=>{const dx=x-6,dy=y-4.5,c=Math.cos(ang),s=Math.sin(ang);return[(dx*c-dy*s)*36,(dx*s+dy*c)*36*incl-z*31]};
+const pts=a=>a.map(p=>P(...p).join(",")).join(" ");
+const prof=(x,y)=>(x-6)*Math.sin(ang)+(y-4.5)*Math.cos(ang);
+
+const gPiso=el("g",{},svg),gGrade=el("g",{},svg),gVol=el("g",{},svg),gRot=el("g",{},svg);
+comodos.forEach((c,i)=>{
+ c.area=c.r[2]*c.r[3];
+ c.p=el("polygon",{class:"piso","data-i":i},gPiso);
+ c.t=el("text",{class:"rot"},gRot);c.t.textContent=c.n;
+ c.b=document.createElement("button");c.b.textContent=c.n;c.b.onclick=()=>abrir(i);
+ c.b.onmouseenter=()=>c.p.classList.add("on");
+ c.b.onmouseleave=()=>{if(sel!==i)c.p.classList.remove("on")};
+ $("#chips").appendChild(c.b);
+});
+
+function desenhar(){
+ comodos.forEach(c=>{
+  const[x,y,w,h]=c.r;
+  c.p.setAttribute("points",pts([[x,y],[x+w,y],[x+w,y+h],[x,y+h]]));
+  const[a,b]=P(x+w/2,y+h/2,.2);c.t.setAttribute("x",a);c.t.setAttribute("y",b);
+ });
+ gGrade.textContent="";
+ const linha=(a,b)=>{const p=P(...a),q=P(...b);el("line",{class:"gr",x1:p[0],y1:p[1],x2:q[0],y2:q[1]},gGrade)};
+ for(let x=1;x<12;x++)linha([x,0],[x,9]);
+ for(let y=1;y<9;y++)linha([0,y],[12,y]);
+ const vol=[];
+ paredes.forEach(([a,b,c,d,h=1.4])=>vol.push({z:prof((a+c)/2,(b+d)/2),f:[[[a,b],[c,d],[c,d,h],[a,b,h]]],k:"par"}));
+ moveis.forEach(([x,y,w,l,h])=>{
+  const q=[[x,y],[x+w,y],[x+w,y+l],[x,y+l]];
+  const lados=q.map((p,i)=>{const n=q[(i+1)%4];return[p,n,[...n,h],[...p,h]]});
+  lados.sort((m,n)=>prof((m[0][0]+m[1][0])/2,(m[0][1]+m[1][1])/2)-prof((n[0][0]+n[1][0])/2,(n[0][1]+n[1][1])/2));
+  vol.push({z:prof(x+w/2,y+l/2),f:[...lados,q.map(p=>[...p,h])],k:"mov"});
+ });
+ gVol.textContent="";
+ vol.sort((a,b)=>a.z-b.z).forEach(v=>v.f.forEach(f=>el("polygon",{class:v.k,points:pts(f)},gVol)));
+}
+
+function abrir(i){
+ sel=i;
+ comodos.forEach((c,j)=>{c.p.classList.toggle("on",i===j);c.b.classList.toggle("on",i===j)});
+ const c=comodos[i],info=$("#info");
+ info.querySelector("strong").textContent=c.n;
+ info.querySelector("em").textContent=c.area+" m²";
+ info.querySelector("p").textContent=c.d;
+ info.hidden=false;
+}
+$("#info button").onclick=()=>{$("#info").hidden=true;sel=null;comodos.forEach(c=>{c.p.classList.remove("on");c.b.classList.remove("on")})};
+
+// arrastar gira; toque sem arrastar seleciona
+let ini=null;
+svg.addEventListener("pointerdown",e=>{ini={x:e.clientX,y:e.clientY,a:ang,t:incl,i:e.target.dataset.i,moveu:false};svg.setPointerCapture(e.pointerId)});
+svg.addEventListener("pointermove",e=>{
+ if(!ini)return;
+ const dx=e.clientX-ini.x,dy=e.clientY-ini.y;
+ if(Math.hypot(dx,dy)>6)ini.moveu=true;
+ if(!ini.moveu)return;
+ ang=ini.a-dx*.01;
+ if(e.pointerType==="mouse")incl=Math.min(.9,Math.max(.35,ini.t+dy*.004));
+ desenhar();
+});
+svg.addEventListener("pointerup",()=>{if(ini&&!ini.moveu&&ini.i!==undefined)abrir(+ini.i);ini=null});
+svg.addEventListener("pointercancel",()=>ini=null);
+desenhar();
+
+// galeria
+const R=(x,y,w,h)=>`<rect class="d" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+const G=d=>`<path class="g" d="${d}"/>`;
+const projetos=[
+ {n:"Casa térrea compacta",r:"Planta baixa humanizada",d:"Estudo de casa com dois quartos e área social integrada.",i:["Layout de mobiliário","Circulação curta","Escala sugerida 1:50"],s:R(20,20,200,120)+R(20,20,80,60)+R(20,80,80,60)+G("M115 100h45v25h-45zM175 35h30v60h-30zM35 32h35v35H35zM20 152h200")},
+ {n:"Fachada contemporânea",r:"Desenho técnico 2D",d:"Elevação frontal com volumes retos e grandes aberturas.",i:["Alturas cotadas","Indicação de materiais","Escala sugerida 1:50"],s:R(25,60,110,80)+R(135,35,80,105)+R(45,85,65,55)+G("M10 140h220M150 55h50v35h-50zM175 55v35M77 85v55M25 48h110M25 43v10M135 43v10")},
+ {n:"Estúdio integrado",r:"Layout digital",d:"Organização de um espaço reduzido com quarto, trabalho e cozinha.",i:["Zonas bem definidas","Móveis multiuso","Prancha de apresentação"],s:R(35,15,170,130)+R(145,15,60,55)+G("M45 25h55v70H45zM45 45h55M45 120h80v15H45zM145 115h50v20h-50zM155 25h40v30h-40z")}
+];
+const desenho=p=>`<svg viewBox="0 0 240 160" aria-hidden="true">${p.s}</svg>`;
+projetos.forEach(p=>{
+ const b=document.createElement("button");b.className="card";
+ b.innerHTML=desenho(p)+`<h3>${p.n}</h3><p>${p.r}</p>`;
+ b.onclick=()=>{
+  $("#modal h3").textContent=p.n;
+  $("#modal div").innerHTML=desenho(p)+`<p>${p.d}</p><ul>${p.i.map(x=>`<li>${x}</li>`).join("")}</ul><br>`;
+  $("#modal").showModal();
+ };
+ $("#galeria").appendChild(b);
+});
+</script>
+</body>
+</html>
